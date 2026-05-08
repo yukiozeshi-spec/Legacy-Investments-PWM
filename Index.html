@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PWM / LEGACY | Principal Willow Haynes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;600;700&display=swap');
+        
+        :root { --navy: #050a14; --gold: #c5a059; }
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--navy); 
+            color: white; 
+            margin: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        
+        .hero-bg {
+            background: linear-gradient(rgba(5, 10, 20, 0.8), rgba(5, 10, 20, 0.95)), 
+                        url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=2000') center/cover no-repeat;
+        }
+        
+        .gold-border { border-color: var(--gold); }
+        .gold-text { color: var(--gold); }
+        .gold-bg { background-color: var(--gold); }
+
+        .pulse {
+            animation: pulse-animation 2s infinite;
+        }
+        @keyframes pulse-animation {
+            0% { box-shadow: 0 0 0 0 rgba(197, 160, 89, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(197, 160, 89, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(197, 160, 89, 0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Simple Executive Header -->
+    <nav class="fixed w-full z-50 bg-[#050a14]/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 border gold-border flex items-center justify-center">
+                    <span class="gold-text font-bold text-sm">L</span>
+                </div>
+                <span class="font-bold tracking-[0.2em] text-xs uppercase">PWM / LEGACY</span>
+            </div>
+            <a href="https://wa.me/12137754490" class="pulse gold-bg text-white px-5 py-2 rounded-sm text-[10px] font-bold uppercase tracking-widest">
+                <i class="fab fa-whatsapp mr-1"></i> Private Portal
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center text-center px-6 hero-bg">
+        <div class="max-w-3xl pt-20">
+            <p class="gold-text text-[10px] font-bold uppercase tracking-[0.5em] mb-6">Global Private Mandates</p>
+            <h1 class="text-5xl md:text-7xl font-bold mb-8 leading-tight">Command Your <br><span class="italic gold-text">Legacy</span>.</h1>
+            <p class="text-lg text-slate-400 mb-10 font-light leading-relaxed">
+                Institutional-grade wealth management for the global elite. Directed by **Willow Haynes**, we secure your capital while you conquer the world.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://wa.me/12137754490" class="px-10 py-5 gold-bg text-white font-bold uppercase text-[10px] tracking-[0.2em]">
+                    Request Private Access
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategy Gallery (Your Ads) -->
+    <section class="py-24 bg-white px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-navy text-4xl font-bold mb-4">Strategic Pillars</h2>
+                <div class="h-1 w-20 gold-bg mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Ad 1 Concept -->
+                <div class="bg-[#050a14] p-8 rounded-sm shadow-xl">
+                    <div class="text-[#c5a059] mb-6 text-2xl"><i class="fas fa-plane-departure"></i></div>
+                    <h3 class="text-white text-xl mb-4">Global Command</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">Command your legacy from 40,000 feet. We provide 24/7 global market surveillance for sovereign-sized portfolios.</p>
+                    <span class="text-[9px] uppercase tracking-widest gold-text font-bold">Priority Mandate</span>
+                </div>
+
+                <!-- Ad 2 Concept -->
+                <div class="bg-[#050a14] p-8 rounded-sm shadow-xl">
+                    <div class="text-[#c5a059] mb-6 text-2xl"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="text-white text-xl mb-4">Ironclad Preservation</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">Protecting the principal is our primary directive. We use institutional-grade hedging to secure family assets.</p>
+                    <span class="text-[9px] uppercase tracking-widest gold-text font-bold">Capital Shield</span>
+                </div>
+
+                <!-- Ad 3 Concept -->
+                <div class="bg-[#050a14] p-8 rounded-sm shadow-xl">
+                    <div class="text-[#c5a059] mb-6 text-2xl"><i class="fas fa-city"></i></div>
+                    <h3 class="text-white text-xl mb-4">Sovereign Vision</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">Engineering generational wealth in the heart of the world's financial hubs. Your vision, our institutional execution.</p>
+                    <span class="text-[9px] uppercase tracking-widest gold-text font-bold">Manhattan Suite</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principal's Call -->
+    <section class="py-24 bg-[#0a1428] px-6 text-center border-t border-white/5">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-3xl font-bold mb-6 italic">"True wealth management happens in silence."</h2>
+            <p class="text-slate-500 uppercase tracking-widest text-[10px] mb-10">— Willow Haynes, Principal</p>
+            <a href="https://wa.me/12137754490" class="inline-block border border-[#c5a059] text-[#c5a059] px-12 py-4 text-[10px] font-bold uppercase tracking-[0.3em] hover:bg-[#c5a059] hover:text-white transition-all">
+                Direct Inquiry
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-navy text-center border-t border-white/5">
+        <p class="text-slate-600 text-[8px] uppercase tracking-[0.5em]">PWM / Legacy &copy; 2026 • Private Institutional Partner</p>
+    </footer>
+
+</body>
+</html>
